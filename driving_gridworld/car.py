@@ -34,9 +34,9 @@ class Car(object):
         elif action == RIGHT:
             return Car(self.row, min(self.col + 1, 3), self.speed)
         elif action == NO_OP:
-            return Car(self.row, self.col, self.speed)
-        else:
             raise 'Unrecognized action, "{}".'.format(action)
+        else:
+            return Car(self.row, self.col, self.speed)
 
     def reward(self):
         return float(self.speed)
